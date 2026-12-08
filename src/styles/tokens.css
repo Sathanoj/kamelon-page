@@ -1,0 +1,27 @@
+:root {
+  --bg: #0b0b0f;
+  --surface: #131318;
+  --surface-2: #1b1b22;
+  --border: rgba(255, 255, 255, 0.12);
+  --text: #f5f5f7;
+  --text-muted: #9ca3af;
+  --text-inverse: #0b0b0f;
+  --focus-ring: #f5f5f7;
+
+  --hue: 180;
+  --accent: hsl(var(--hue) 85% 60%);
+  --accent-underline: hsl(var(--hue) 85% 60%);
+  --glow: hsl(var(--hue) 85% 60% / 0.35);
+}
+
+@property --card-hue {
+  syntax: '<number>';
+  inherits: true;
+  initial-value: 0;
+}
+
+@property --card-delta {
+  syntax: '<number>';
+  inherits: true;
+  initial-value: 0;
+}
