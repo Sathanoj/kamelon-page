@@ -1,0 +1,12 @@
+# Dependências e build
+node_modules
+dist
+*.local
+.DS_Store
+
+# Motor Kamelon (instalado via `kamelon init` — não versionado)
+AGENTS.md
+.agents/
+.claude-plugin/
+.opencode/
+.vscode/
