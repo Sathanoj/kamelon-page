@@ -15,7 +15,7 @@ A página apresenta o produto, explica os 4 estados do motor (Setup → Análise
 - **Tema camaleão** — a matiz da página acompanha o scroll, reage ao hover e gira sozinha após inatividade.
 - **Bilíngue PT/EN** — troca instantânea pelo header, com detecção do idioma do navegador e preferência persistida.
 - **Seções** — Hero, Como funciona, Instalação (com botão copiar), Projetos e Rodapé.
-- **Grid de projetos** — cards com link direto para os repositórios.
+- **Grid de projetos** — cards com screenshot, link direto para os repositórios e para a versão publicada.
 
 ## Como rodar
 
@@ -31,15 +31,35 @@ npm run build    # type-check + bundle em dist/
 npm run preview  # serve o dist/ localmente
 ```
 
+## Grade de projetos
+
+Os cards não são escritos à mão: saem dos `meta.json` da galeria
+[Kamelon-Projects](https://github.com/Sathanoj/Kamelon-Projects), que é a fonte da
+verdade de cada projeto (nome, tagline PT/EN, repositório, site e screenshot).
+
+```bash
+npm run projects:sync    # lê a galeria em ../kamelon-projects e regrava o snapshot
+```
+
+O script copia os screenshots para `public/projects/` e escreve
+`src/data/projects.generated.json`. **O snapshot é versionado**, então o build e o
+deploy não dependem de rede nem do outro repositório — rode o comando e commite
+depois de adicionar ou atualizar um projeto na galeria.
+
+Sem a galeria ao lado, ele clona `github.com/Sathanoj/Kamelon-Projects` em
+`.cache/`. Para apontar outro caminho: `GALLERY_DIR=/caminho npm run projects:sync`.
+
 ## Estrutura
 
 ```
 src/
 ├── components/   # Header, Hero, HowItWorks, Install, Projects, ProjectCard, Footer
-├── data/         # lista de projetos exibidos
+├── data/         # projects.generated.json (snapshot da galeria) + tipos
 ├── hooks/        # useChameleon (tema dinâmico)
 ├── i18n/         # provider + traduções pt/en
 └── styles/       # tokens, estilos globais e de componentes
+scripts/          # sync-projects.mjs (galeria → cards)
+public/projects/  # screenshots copiados da galeria
 docs/             # processo do motor Kamelon (BRD, TRD, PLAN, SESSION, CONTEXT)
 ```
 
