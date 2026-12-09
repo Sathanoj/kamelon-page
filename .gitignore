@@ -4,6 +4,9 @@ dist
 *.local
 .DS_Store
 
+# Clone temporário da galeria feito por scripts/sync-projects.mjs
+.cache/
+
 # Motor Kamelon (instalado via `kamelon init` — não versionado)
 AGENTS.md
 .agents/
