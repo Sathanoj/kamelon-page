@@ -54,3 +54,7 @@ O build é estático (`dist/`) e usa caminhos relativos (`base: './'`), então p
 ## Autor
 
 Jonathas Menezes — [GitHub](https://github.com/Sathanoj) · [LinkedIn](https://linkedin.com/in/jonathas-menezes)
+
+## Licença
+
+[MIT](LICENSE) © 2026 Jonathas Menezes
