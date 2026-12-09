@@ -29,8 +29,6 @@
   "projects.eyebrow": "Projects",
   "projects.title": "Built with Kamelon",
   "projects.subtitle": "Real examples built from scratch with the engine — each one with the full docs process.",
-  "projects.pingpong.desc": "Neon arcade Pong in TypeScript + Vite + HTML5 Canvas, built from scratch with Kamelon.",
-  "projects.kamelonpage.desc": "This very landing page — the engine guiding the engine's own website.",
   "projects.openRepo": "Open the repository on GitHub",
   "footer.rights": "© 2026 Joe · Built with Kamelon"
 }

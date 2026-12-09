@@ -399,7 +399,7 @@
 }
 
 .pcard__thumb {
-  aspect-ratio: 16 / 9;
+  aspect-ratio: 16 / 10;
   border-bottom: 1px solid hsl(calc(var(--hue) + var(--card-hue-eff)) 85% 60% / 0.2);
 }
 

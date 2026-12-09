@@ -1,30 +1,29 @@
-import type { Dict } from '../i18n/I18nProvider'
+import generated from './projects.generated.json'
 
 export type Project = {
   id: string
   name: string
-  descriptionKey: keyof Dict
-  /** Link do topo do card (GitHub) */
+  /** Descrição por idioma, vinda do `tagline`/`taglineEn` do meta.json */
+  description: { pt: string; en: string }
+  /** Repositório (link "GitHub ↗" do card) */
   repo?: string
-  /** Destino do clique do card (na V1 = repositório; 'este site' = URL de publicação) */
+  /** Destino do clique no card: site publicado ou página de releases */
   url?: string
-  /** Print do projeto (pendente — placeholder enquanto vazio) */
+  /** Screenshot do projeto, resolvido contra a base do site */
   image?: string
 }
 
-export const projects: Project[] = [
-  {
-    id: 'pingpong',
-    name: 'Pingpong',
-    descriptionKey: 'projects.pingpong.desc',
-    repo: 'https://github.com/Sathanoj/kamelon-projects/tree/main/pingpong',
-    url: 'https://github.com/Sathanoj/kamelon-projects/tree/main/pingpong',
-  },
-  {
-    id: 'kamelon-page',
-    name: 'Kamelon Page',
-    descriptionKey: 'projects.kamelonpage.desc',
-    repo: 'https://github.com/Sathanoj/kamelon-page',
-    url: 'https://sathanoj.github.io/kamelon-page/',
-  },
-]
+const base = import.meta.env.BASE_URL
+
+/**
+ * Fonte: os `meta.json` de github.com/Sathanoj/Kamelon-Projects.
+ * Não edite este arquivo à mão — rode `npm run projects:sync`.
+ */
+export const projects: Project[] = generated.map((project) => ({
+  id: project.id,
+  name: project.name,
+  description: project.description,
+  repo: project.repo || undefined,
+  url: project.url || undefined,
+  image: project.image ? `${base}${project.image}` : undefined,
+}))

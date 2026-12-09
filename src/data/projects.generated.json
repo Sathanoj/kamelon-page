@@ -1,0 +1,24 @@
+[
+  {
+    "id": "kamelon-page",
+    "name": "Kamelon Page",
+    "description": {
+      "pt": "Landing page oficial do motor Kamelon",
+      "en": "The official landing page of the Kamelon engine"
+    },
+    "repo": "https://github.com/Sathanoj/kamelon-page",
+    "url": "https://sathanoj.github.io/kamelon-page/",
+    "image": "projects/kamelon-page.webp"
+  },
+  {
+    "id": "pingpong",
+    "name": "PONG Neon Arcade",
+    "description": {
+      "pt": "Pong single-player com IA em 3 níveis e visual neon — zero assets externos",
+      "en": "Single-player Pong with 3-level AI and neon visuals — zero external assets"
+    },
+    "repo": "https://github.com/Sathanoj/pingpong",
+    "url": "https://sathanoj.github.io/pingpong/",
+    "image": "projects/pingpong.webp"
+  }
+]

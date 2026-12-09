@@ -29,8 +29,6 @@
   "projects.eyebrow": "Projetos",
   "projects.title": "Feito com o Kamelon",
   "projects.subtitle": "Exemplos reais construídos do zero com o motor — cada um com o processo completo de docs.",
-  "projects.pingpong.desc": "Pong arcade neon em TypeScript + Vite + HTML5 Canvas, construído do zero com o Kamelon.",
-  "projects.kamelonpage.desc": "Esta própria landing page — o motor guiando a construção do próprio site do motor.",
   "projects.openRepo": "Abrir o repositório no GitHub",
   "footer.rights": "© 2026 Joe · Feito com o Kamelon"
 }

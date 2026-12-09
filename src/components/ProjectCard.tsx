@@ -8,7 +8,7 @@ type Props = {
 }
 
 export default function ProjectCard({ project, hueOffset }: Props) {
-  const { t } = useI18n()
+  const { t, lang } = useI18n()
   const cardStyle = { '--card-hue': String(hueOffset) } as CSSProperties
 
   return (
@@ -44,7 +44,7 @@ export default function ProjectCard({ project, hueOffset }: Props) {
             </a>
           )}
         </div>
-        <p className="pcard__desc">{t(project.descriptionKey)}</p>
+        <p className="pcard__desc">{project.description[lang]}</p>
       </div>
     </li>
   )
