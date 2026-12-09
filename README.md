@@ -4,6 +4,10 @@ Landing page oficial do **Kamelon** — motor de governança de desenvolvimento 
 
 A página apresenta o produto, explica os 4 estados do motor (Setup → Análise → Planejamento → Execução), ensina a instalação e mostra projetos reais construídos com ele.
 
+![Print da landing page: hero com o tema camaleão](https://raw.githubusercontent.com/Sathanoj/Kamelon-Projects/main/kamelon-page/screenshot.webp)
+
+*Print do build publicado. Case study na [vitrine do Kamelon Projects](https://github.com/Sathanoj/Kamelon-Projects/tree/main/kamelon-page).*
+
 ## Stack
 
 - **React 18** + **TypeScript**
