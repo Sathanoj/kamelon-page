@@ -24,6 +24,7 @@ export const projects: Project[] = [
     id: 'kamelon-page',
     name: 'Kamelon Page',
     descriptionKey: 'projects.kamelonpage.desc',
-    // repo e url pendentes: a URL de publicação (GitHub Pages) é definida no deploy (Etapa 7)
+    repo: 'https://github.com/Sathanoj/kamelon-page',
+    url: 'https://sathanoj.github.io/kamelon-page/',
   },
 ]
