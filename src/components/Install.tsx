@@ -3,6 +3,11 @@ import { useI18n } from '../i18n/I18nProvider'
 
 const INSTALLERS = [
   {
+    id: 'npm',
+    labelKey: 'install.npm.label',
+    command: 'npx kamelon init',
+  },
+  {
     id: 'windows',
     labelKey: 'install.windows.label',
     command: 'irm https://raw.githubusercontent.com/Sathanoj/Kamelon/main/install.ps1 | iex',
