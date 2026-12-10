@@ -71,13 +71,15 @@ docs/             # processo do motor Kamelon (BRD, TRD, PLAN, SESSION, CONTEXT)
 
 Este projeto foi construído com o [Motor Kamelon](https://github.com/Sathanoj/Kamelon). A pasta [`docs/`](docs/) guarda o processo completo — requisitos (BRD), decisões técnicas (TRD), planejamento (PLAN) e sessões de execução — para que qualquer pessoa veja *como* a IA construiu, não só o resultado.
 
-O motor (`v0.0.3`) fica em `Kamelon/` e não é versionado — o repositório tem só o produto:
+O motor (`v0.0.4`) fica em `Kamelon/` e não é versionado — o repositório tem só o produto:
 
 ```bash
-npx kamelon init                       # reinstala o motor em Kamelon/
-npx kamelon status --motor Kamelon     # fase da sessão e progresso do PLAN.md
-npx kamelon upgrade --motor Kamelon    # atualiza o motor
+npx kamelon init        # reinstala o motor em Kamelon/
+npx kamelon status      # fase da sessão e progresso do PLAN.md
+npx kamelon upgrade     # atualiza o motor
 ```
+
+Os comandos detectam o motor em `Kamelon/` sozinhos.
 
 ## Deploy
 
