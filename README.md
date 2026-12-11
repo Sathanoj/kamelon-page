@@ -1,4 +1,4 @@
-# 🦎 Kamelon Page
+# Kamelon Page
 
 Landing page oficial do **Kamelon** — motor de governança de desenvolvimento que guia agentes de IA do escopo ao código.
 
@@ -71,7 +71,7 @@ docs/             # processo do motor Kamelon (BRD, TRD, PLAN, SESSION, CONTEXT)
 
 Este projeto foi construído com o [Motor Kamelon](https://github.com/Sathanoj/Kamelon). A pasta [`docs/`](docs/) guarda o processo completo — requisitos (BRD), decisões técnicas (TRD), planejamento (PLAN) e sessões de execução — para que qualquer pessoa veja *como* a IA construiu, não só o resultado.
 
-O motor (`v0.0.4`) fica em `Kamelon/` e não é versionado — o repositório tem só o produto:
+O motor fica em `Kamelon/` e não é versionado — o repositório tem só o produto:
 
 ```bash
 npx kamelon init        # reinstala o motor em Kamelon/
