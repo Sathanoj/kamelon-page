@@ -12,4 +12,4 @@
 - **Motivo de Reprovação:** —
 - **Motivo de Reprovação:** —
 - **Motivo de Reprovação:** Etapa 1 — cor não mudava no scroll e botões sem ação (corrigido e validado)
-- **Motivo de Reprovação:** <!-- se reprovada: o que o usuário esperava e não aconteceu -->
+- **Motivo de Reprovação:** —
