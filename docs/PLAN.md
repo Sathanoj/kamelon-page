@@ -15,6 +15,7 @@ Projeto **novo** (produto criado na raiz, Modo A embutido). **Não serão tocado
 - **Arquivos:** `package.json`, `vite.config.ts`, `tsconfig.json`, `tsconfig.node.json`, `index.html`, `src/main.tsx`, `src/App.tsx`, `src/styles/tokens.css`, `src/styles/global.css`, `src/hooks/useChameleon.ts`, `src/components/Hero.tsx`
 - **Critério de Aceite (observável):** Abra `http://localhost:5173` — veja "Kamelon" e os 2 botões. Role a página — o matiz de destaque muda. Pare de mexer por 5 segundos — a cor começa a girar sozinha.
 - **Prova (verificação):** `npm run build` conclui sem erros (TypeScript + Vite). ✔ Registrada: `tsc --noEmit && vite build` → "✓ built in 425ms" (29 módulos, sem erros); `npm run preview` → HTTP 200, HTML com `#root` servido. Bloqueio prévio declarado: Node/npm ausentes → instalados pelo usuário (v26.14.0) e PATH atualizado.
+- **Validação Humana:** validada em 2026-12-08
 - **Dados do Cliente (se houver):** nenhum.
 - **Motivo de Reprovação (preenchido no loop):** (1) cor não mudava ao rolar — página sem altura de rolagem (só Hero 100vh); (2) cliques nos botões sem efeito — âncoras `#como-funciona`/`#download` apontavam para seções inexistentes. Correção: gradiente movido para `body` (`background-attachment: fixed`) + área de rolagem com as âncoras.
 
@@ -25,6 +26,7 @@ Projeto **novo** (produto criado na raiz, Modo A embutido). **Não serão tocado
 - **Arquivos:** `src/i18n/I18nProvider.tsx`, `src/i18n/pt.json`, `src/i18n/en.json`, `src/components/Header.tsx`, `src/App.tsx`, `src/components/Hero.tsx` (texto via chaves), `src/styles/components.css`
 - **Critério de Aceite (observável):** Clique em "EN" — todo o texto muda para inglês instantaneamente. Recarregue a página — continua em inglês. Abra em janela anônima com navegador em inglês — o site abre em inglês.
 - **Prova (verificação):** `npm run build` sem erros. ✔ Registrada: `tsc --noEmit && vite build` → "✓ built in 512ms" (33 módulos, sem erros). Testes manuais cobertos no critério de aceite (troca de idioma, persistência e detecção do navegador).
+- **Validação Humana:** validada em 2026-12-08
 - **Dados do Cliente (se houver):** nenhum (traduções geradas pela IA e revisadas pelo cliente).
 - **Motivo de Reprovação (preenchido no loop):**
 
@@ -35,6 +37,7 @@ Projeto **novo** (produto criado na raiz, Modo A embutido). **Não serão tocado
 - **Arquivos:** `src/components/HowItWorks.tsx`, `src/i18n/pt.json`, `src/i18n/en.json`, `src/styles/components.css`
 - **Critério de Aceite (observável):** Role até a seção — veja os 4 estados em ordem. Troque para EN — os textos dos 4 estados mudam para inglês.
 - **Prova (verificação):** `npm run build` sem erros. ✔ Registrada: `tsc --noEmit && vite build` → "✓ built in 509ms" (34 módulos, sem erros).
+- **Validação Humana:** validada em 2026-12-08
 - **Dados do Cliente (se houver):** conteúdo dos estados baseado no motor real (AGENTS.md/README do Kamelon).
 - **Motivo de Reprovação (preenchido no loop):**
 
@@ -45,6 +48,7 @@ Projeto **novo** (produto criado na raiz, Modo A embutido). **Não serão tocado
 - **Arquivos:** `src/components/Install.tsx`, `src/i18n/pt.json`, `src/i18n/en.json`, `src/styles/components.css`
 - **Critério de Aceite (observável):** Clique em "copiar" no bloco Windows — cole no terminal/editor e confira que o comando exato foi copiado. Clique no link do repositório — abre o GitHub do Kamelon.
 - **Prova (verificação):** `npm run build` sem erros. ✔ Registrada: `tsc --noEmit && vite build` → "✓ built in 510ms" (35 módulos, sem erros).
+- **Validação Humana:** validada em 2026-12-08
 - **Dados do Cliente (se houver):** comandos reais já confirmados do README (github.com/Sathanoj/Kamelon).
 - **Motivo de Reprovação (preenchido no loop):** cards com fundo cinza chapado quebram a imersão das cores animadas; layout feio; botão "Copiar comando" grande demais; comando quebra em 2 linhas; frase alternativa solta embaixo dos cards. Correção: cards translúcidos com gradiente do hue + blur, linha compacta (rótulo + comando + botão pequeno), comando em 1 linha com scroll horizontal, frase integrada e com "Baixe o zip" como link real.
 - **Motivo de Reprovação (preenchido no loop):**
@@ -56,6 +60,7 @@ Projeto **novo** (produto criado na raiz, Modo A embutido). **Não serão tocado
 - **Arquivos:** `src/data/projects.ts`, `src/components/Projects.tsx`, `src/components/ProjectCard.tsx`, `src/components/Footer.tsx`, `src/i18n/pt.json`, `src/i18n/en.json`, `src/styles/components.css`
 - **Critério de Aceite (observável):** Clique no card "Pingpong" — abre `github.com/Sathanoj/kamelon-projects/tree/main/pingpong`. Clique no link do GitHub no topo — abre o repositório. No rodapé, clique em LinkedIn — abre `linkedin.com/in/jonathas-menezes`; e-mail exibido é `jonathassmnz@gmail.com`.
 - **Prova (verificação):** `npm run build` sem erros. ✔ Registrada: `tsc --noEmit && vite build` → "✓ built in 464ms" (39 módulos, sem erros).
+- **Validação Humana:** validada em 2026-12-08
 - **Dados do Cliente (se houver):** prints dos projetos **pendentes** — cards usam gradiente-placeholder até o envio; link real do card "Este site" será a URL de publicação (Etapa 7).
 - **Motivo de Reprovação (preenchido no loop):**
 
