@@ -13,3 +13,11 @@
 - **Motivo de Reprovação:** —
 - **Motivo de Reprovação:** Etapa 1 — cor não mudava no scroll e botões sem ação (corrigido e validado)
 - **Motivo de Reprovação:** —
+
+## Log
+- 2026-12-08 · Etapa 1: Scaffold Vite+React+TS + tema camaleão base (Hero visível) [x] · prova: npm run build conclui sem erros (TypeScript + Vite). ✔
+- 2026-12-08 · Etapa 2: i18n PT/EN + seletor no Header [x] · prova: npm run build sem erros. ✔ Registrada: tsc --noEmit &&
+- 2026-12-08 · Etapa 3: Seção "Como funciona o Kamelon" (4 estados do motor) [x] · prova: npm run build sem erros. ✔ Registrada: tsc --noEmit &&
+- 2026-12-08 · Etapa 4: Seção Download/Instalação (comandos + copiar) [x] · prova: npm run build sem erros. ✔ Registrada: tsc --noEmit &&
+- 2026-12-08 · Etapa 5: Grid de projetos + cards + rodapé [x] · prova: npm run build sem erros. ✔ Registrada: tsc --noEmit &&
+- 2026-12-09 · Etapa 6: Efeitos camaleão completos + acessibilidade (teclado, foco, reduced-motion) [~] · prova: npm run build sem erros. ✔ Registrada: tsc --noEmit &&
